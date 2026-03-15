@@ -1,0 +1,205 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Inter,sans-serif;
+background:#f5f7fb;
+color:#222;
+line-height:1.6;
+}
+
+.container{
+width:90%;
+max-width:1100px;
+margin:auto;
+}
+
+header{
+background:white;
+border-bottom:1px solid #eee;
+padding:20px 0;
+}
+
+.nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-weight:700;
+font-size:20px;
+color:#0074D9;
+}
+
+.btn{
+background:#FFCC00;
+color:#222;
+padding:12px 20px;
+border-radius:8px;
+text-decoration:none;
+font-weight:600;
+}
+
+.hero{
+padding:80px 0;
+text-align:center;
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+
+.hero h1{
+font-size:40px;
+margin-bottom:20px;
+color:#0074D9;
+}
+
+.hero p{
+font-size:18px;
+margin-bottom:30px;
+}
+
+.hero img{
+width:100%;
+max-width:650px;
+display:block;
+margin:40px auto 0;
+}
+
+.section{
+padding:70px 0;
+}
+
+.section-title{
+text-align:center;
+font-size:30px;
+margin-bottom:40px;
+}
+
+.features{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:30px;
+margin-top:30px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 8px 20px rgba(0,0,0,0.06);
+text-align:center;
+font-weight:500;
+transition:all 0.25s ease;
+cursor:default;
+}
+
+.card:hover{
+transform:translateY(-5px);
+box-shadow:0 12px 30px rgba(0,0,0,0.12);
+}
+
+.steps{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+text-align:center;
+}
+
+.step{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+.video{
+text-align:center;
+}
+
+.video iframe{
+width:100%;
+max-width:700px;
+height:400px;
+border:none;
+border-radius:10px;
+}
+
+.cta{
+background:#0074D9;
+color:white;
+text-align:center;
+padding:60px 20px;
+}
+
+.cta h2{
+margin-bottom:20px;
+}
+
+.cta .btn{
+background:#FFCC00;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:white;
+margin-top:40px;
+color:#666;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:30px;
+}
+
+.video iframe{
+height:250px;
+}
+
+}
+
+/* Sección de video */
+.video{
+text-align:center;
+}
+
+/* Video demostración */
+.video-demo{
+width:100%;
+max-width:800px;
+border-radius:12px;
+margin-top:20px;
+box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* Responsive para celular */
+@media (max-width:768px){
+
+.video-demo{
+max-width:100%;
+}
+
+}
+
+/* correccion boton hero */
+.hero .btn{
+margin-top:20px;
+margin-bottom:30px;
+}
+
+.hero .container{
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+
+.hero .btn{
+display:inline-block;
+margin:30px auto;
+}
